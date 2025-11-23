@@ -1,0 +1,118 @@
+.video-background {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+#bg-video {
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  filter: brightness(0.4); 
+}
+.height{
+  height: 5vh;
+}
+
+
+.content {
+  position: relative;
+  z-index: 10;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+#AI, #image, #video, #voice, #code, #notes, #MSmathsolver {
+  margin-top: 80px;
+}
+
+#AI h1, #image h1, #video h1, #voice h1, #code h1, #notes h1, #MSmathsolver h1 {
+  color: #f8f9fa;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.content-1 {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px;
+  width: 260px;
+  height: 320px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+  text-align: center;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+  
+  
+}
+
+.content-1:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+
+    
+}
+
+
+.content-1 img {
+  border-radius: 15px;
+  margin-bottom: 10px;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.content-1 h1 {
+  font-size: 18px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+
+.d-flex.flex-row {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+#AI > h1, #image > h1, #video > h1, #voice > h1, #code > h1, #notes > h1, #MSmathsolver > h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  border-bottom: 3px solid rgba(255,255,255,0.6);
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .content {
+    padding-top: 80px;
+  }
+  .content-1 {
+    width: 90%;
+    height: auto;
+  }
+}
+
